@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#f5f7fc">
+    <title>Register student · Student Companion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="registration-shell">
+        <a class="back-link" href="../web/index.html">← <span>Student Companion</span></a>
+        <section class="form-card">
+            <div class="form-brand"><span class="brand-mark">SC</span><span>STUDENT COMPANION <small>LAB 12 · WEB REGISTRATION</small></span></div>
+            <p class="eyebrow">STUDENT INFORMATION</p>
+            <h1>Register a student</h1>
+            <p class="form-intro">Enter the basic student details. The Servlet validates your form and returns a registration summary.</p>
+            <form method="post" action="register">
+                <label for="student-name">Student name</label>
+                <input id="student-name" name="name" autocomplete="name" placeholder="e.g. Asha Rao" required>
+
+                <label for="student-usn">University seat number</label>
+                <input id="student-usn" name="usn" autocomplete="off" placeholder="e.g. 1BAIL30601" required>
+
+                <label for="student-department">Department</label>
+                <input id="student-department" name="department" autocomplete="organization-title" placeholder="e.g. AIML" required>
+
+                <label for="student-semester">Semester</label>
+                <select id="student-semester" name="semester" required>
+                    <option value="" selected disabled>Select semester</option>
+                    <option value="1">Semester 1</option>
+                    <option value="2">Semester 2</option>
+                    <option value="3">Semester 3</option>
+                    <option value="4">Semester 4</option>
+                    <option value="5">Semester 5</option>
+                    <option value="6">Semester 6</option>
+                    <option value="7">Semester 7</option>
+                    <option value="8">Semester 8</option>
+                </select>
+                <button type="submit">Submit registration <span>→</span></button>
+            </form>
+            <p class="form-note"><span>i</span> Form submissions are handled by the StudentServlet POST mapping.</p>
+        </section>
+        <footer>OOPs with Java Programming · 1BAIL306</footer>
+    </main>
+</body>
+</html>

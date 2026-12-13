@@ -1,0 +1,48 @@
+:root {
+    --ink: #192541;
+    --muted: #78839a;
+    --line: #e8ebf3;
+    --indigo: #5367e8;
+    --purple: #8060d8;
+    --canvas: #f5f7fc;
+}
+
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    min-height: 100vh;
+    padding: 25px;
+    background: radial-gradient(circle at 8% 12%, #eceeff 0, transparent 28%), var(--canvas);
+    color: var(--ink);
+    font: 14px Inter, "Segoe UI", Roboto, Arial, sans-serif;
+}
+
+.registration-shell { width: min(100%, 510px); margin: 0 auto; }
+.back-link { display: inline-flex; align-items: center; gap: 8px; margin: 6px 0 19px; color: #6877d7; font-size: 11px; font-weight: 700; text-decoration: none; }
+.back-link:hover { text-decoration: underline; }
+.form-card { padding: 29px 32px; border: 1px solid var(--line); border-radius: 19px; background: #fff; box-shadow: 0 20px 60px rgba(32, 48, 91, .08); }
+.form-brand { display: flex; align-items: center; gap: 10px; margin-bottom: 27px; color: #58657f; font-size: 9px; font-weight: 800; letter-spacing: .8px; }
+.form-brand small { display: block; margin-top: 4px; color: #9aa4b5; font-size: 8px; letter-spacing: .7px; }
+.brand-mark { display: grid; width: 37px; height: 37px; place-items: center; border-radius: 12px; background: linear-gradient(140deg, #6278f0, #895fe0); box-shadow: 0 5px 13px rgba(83, 103, 232, .2); color: white; font-size: 11px; letter-spacing: 0; }
+.eyebrow { margin: 0 0 8px; color: #7985a0; font-size: 9px; font-weight: 800; letter-spacing: 1.2px; }
+h1 { margin: 0 0 8px; font-size: 27px; letter-spacing: -.8px; }
+.form-intro { margin: 0 0 23px; color: var(--muted); font-size: 11px; line-height: 1.65; }
+form { display: block; }
+label { display: block; margin: 0 0 7px; color: #54617a; font-size: 10px; font-weight: 700; }
+input, select { display: block; width: 100%; height: 42px; margin: 0 0 15px; padding: 0 11px; border: 1px solid #e3e7f0; border-radius: 9px; background: #fff; color: var(--ink); font: inherit; font-size: 11px; }
+input::placeholder { color: #aab2c1; }
+input:focus, select:focus { border-color: #a9b2f0; outline: 3px solid rgba(83, 103, 232, .13); }
+form button { display: flex; width: 100%; min-height: 43px; align-items: center; justify-content: center; gap: 9px; margin-top: 3px; border: 0; border-radius: 10px; background: linear-gradient(110deg, var(--indigo), var(--purple)); box-shadow: 0 7px 16px rgba(83, 103, 232, .18); color: #fff; cursor: pointer; font-size: 11px; font-weight: 750; }
+form button:hover { filter: brightness(1.04); transform: translateY(-1px); }
+form button span { font-size: 15px; }
+.form-note { display: flex; align-items: flex-start; gap: 8px; margin: 16px 0 0; color: #8994a9; font-size: 9px; line-height: 1.55; }
+.form-note span { display: grid; width: 15px; height: 15px; flex: 0 0 auto; place-items: center; border: 1px solid #aab4cb; border-radius: 50%; font-weight: 700; }
+footer { padding: 17px 0; color: #9aa4b5; font-size: 9px; text-align: center; }
+
+@media (max-width: 500px) {
+    body { padding: 15px; }
+    .form-card { padding: 23px 19px; border-radius: 16px; }
+    .form-brand { margin-bottom: 24px; }
+    h1 { font-size: 24px; }
+}

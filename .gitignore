@@ -1,0 +1,8 @@
+out/
+target/
+database/*.db
+lib/*.jar
+sources.txt
+*.class
+.idea/
+*.iml

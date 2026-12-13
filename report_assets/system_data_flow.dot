@@ -1,0 +1,27 @@
+digraph StudentCompanion {
+  graph [rankdir=LR, splines=polyline, nodesep=0.55, ranksep=0.7, pad=0.2,
+         bgcolor="white", fontname="Times New Roman", fontsize=13,
+         labelloc="t", label="STUDENT COMPANION — SYSTEM DESIGN / DATA FLOW"];
+  node [shape=box, style="solid", color="#333333", fontcolor="#111111",
+        fontname="Times New Roman", fontsize=11, margin="0.16,0.11", penwidth=1.0];
+  edge [color="#333333", fontcolor="#111111", fontname="Times New Roman", fontsize=9,
+        arrowsize=0.7, penwidth=1.0];
+
+  browser [label="Browser UI\nHTML / CSS / JavaScript"];
+  webapp [label="WebApplication\nJava server"];
+  console [label="Main\nconsole menu"];
+  swing [label="AdminGUI\nSwing window"];
+  service [label="StudentService\nvalidation"];
+  repo [label="StudentRepository\nJDBC"];
+  sqlite [shape=cylinder, label="SQLite database\nstudent_companion.db"];
+
+  { rank=same; console; browser; swing; }
+  { rank=same; service; webapp; }
+  browser -> webapp [label="browser requests"];
+  console -> service;
+  swing -> service;
+  webapp -> service;
+  service -> repo [label="validated writes"];
+  webapp -> repo [label="record reads"];
+  repo -> sqlite [label="SQL"];
+}
